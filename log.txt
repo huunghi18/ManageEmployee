@@ -1,0 +1,63 @@
+2026-03-24 23:08:15[INFO][Company] Company Constructor
+2026-03-24 23:08:16[INFO][addEmployee] Employee Type: 
+2026-03-24 23:08:16[INFO][addEmployee] 0. Part Time Emp: 
+2026-03-24 23:08:16[INFO][addEmployee] 1. Full Time Emp: 
+2026-03-24 23:34:18[INFO][Company] Company Constructor
+2026-03-24 23:34:21[INFO][addEmployee] Employee Type: 
+2026-03-24 23:34:21[INFO][addEmployee] 0. Part Time Emp: 
+2026-03-24 23:34:21[INFO][addEmployee] 1. Full Time Emp: 
+2026-03-29 23:56:20[INFO][Company] Company Constructor
+2026-03-29 23:56:23[INFO][~Company] Company Destructor
+2026-03-30 00:08:23[INFO][Company] Company Constructor
+2026-03-30 00:08:30[INFO][addEmployee] Employee Type: 
+2026-03-30 00:08:30[INFO][addEmployee] 0. Part Time Emp: 
+2026-03-30 00:08:30[INFO][addEmployee] 1. Full Time Emp: 
+2026-03-30 00:08:38[INFO][addEmployee] Employee Type: 
+2026-03-30 00:08:38[INFO][addEmployee] 0. Part Time Emp: 
+2026-03-30 00:08:38[INFO][addEmployee] 1. Full Time Emp: 
+2026-03-30 00:08:48[INFO][addEmployee] Employee Type: 
+2026-03-30 00:08:48[INFO][addEmployee] 0. Part Time Emp: 
+2026-03-30 00:08:48[INFO][addEmployee] 1. Full Time Emp: 
+2026-03-30 00:09:00[INFO][printEmployeeByType] Print Employee 
+2026-03-30 00:09:00[INFO][printEmployeeByType] Print Employee 
+2026-03-30 00:09:00[INFO][printEmployeeByType] Print Employee 
+2026-04-01 00:05:02[INFO][Company] Company Constructor
+2026-04-01 00:05:04[INFO][addEmployee] Employee Type: 
+2026-04-01 00:05:04[INFO][addEmployee] 0. Part Time Emp: 
+2026-04-01 00:05:04[INFO][addEmployee] 1. Full Time Emp: 
+2026-04-01 00:05:17[INFO][addEmployee] Employee Type: 
+2026-04-01 00:05:17[INFO][addEmployee] 0. Part Time Emp: 
+2026-04-01 00:05:17[INFO][addEmployee] 1. Full Time Emp: 
+2026-04-01 00:05:29[INFO][addEmployee] Employee Type: 
+2026-04-01 00:05:29[INFO][addEmployee] 0. Part Time Emp: 
+2026-04-01 00:05:29[INFO][addEmployee] 1. Full Time Emp: 
+2026-04-01 00:05:44[INFO][printListEmployee] Print Employee 
+2026-04-01 00:05:44[INFO][printListEmployee] Print Employee 
+2026-04-01 00:05:44[INFO][printListEmployee] Print Employee 
+2026-04-01 00:10:08[INFO][addEmployee] Employee Type: 
+2026-04-01 00:10:08[INFO][addEmployee] 0. Part Time Emp: 
+2026-04-01 00:10:08[INFO][addEmployee] 1. Full Time Emp: 
+2026-04-01 00:10:20[INFO][printListEmployee] Print Employee 
+2026-04-01 00:10:20[INFO][printListEmployee] Print Employee 
+2026-04-01 00:10:20[INFO][printListEmployee] Print Employee 
+2026-04-01 00:10:20[INFO][printListEmployee] Print Employee 
+2026-04-07 00:09:14[INFO][Company] Company Constructor
+2026-04-07 00:09:15[INFO][addEmployee] Employee Type: 
+2026-04-07 00:09:15[INFO][addEmployee] 0. Part Time Emp: 
+2026-04-07 00:09:15[INFO][addEmployee] 1. Full Time Emp: 
+2026-04-07 00:09:26[INFO][update] Director rcv msg fromAdd new Emp: 
+2026-04-09 00:24:24[INFO][Company] Company Constructor
+2026-04-09 00:24:26[INFO][addEmployee] Employee Type: 
+2026-04-09 00:24:26[INFO][addEmployee] 0. Part Time Emp: 
+2026-04-09 00:24:26[INFO][addEmployee] 1. Full Time Emp: 
+2026-04-09 00:24:35[INFO][update] Director rcv msg fromAdd new Emp: 
+2026-04-09 00:24:38[INFO][addEmployee] Employee Type: 
+2026-04-09 00:24:38[INFO][addEmployee] 0. Part Time Emp: 
+2026-04-09 00:24:38[INFO][addEmployee] 1. Full Time Emp: 
+2026-04-09 00:24:44[INFO][update] Director rcv msg fromAdd new Emp: 
+2026-04-09 00:24:46[INFO][addEmployee] Employee Type: 
+2026-04-09 00:24:46[INFO][addEmployee] 0. Part Time Emp: 
+2026-04-09 00:24:46[INFO][addEmployee] 1. Full Time Emp: 
+2026-04-09 00:24:59[INFO][update] Director rcv msg fromAdd new Emp: 
+2026-04-13 22:23:52[INFO][Company] Company Constructor
+2026-04-13 22:23:54[INFO][addEmployee] Employee Type: 
